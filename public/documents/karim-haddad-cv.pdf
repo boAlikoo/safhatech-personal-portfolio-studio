@@ -1,0 +1,62 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 1673 >>
+stream
+0.95 0.93 0.89 rg 0 0 595 842 re f
+0.067 0.075 0.075 rg 0 645 595 197 re f
+0.85 0.98 0.32 rg 48 663 47 3 re f
+0.96 0.94 0.91 rg
+BT /F2 37 Tf 48 753 Td (Karim Haddad) Tj ET
+BT /F1 16 Tf 49 715 Td (Creative Developer | Beirut, Lebanon) Tj ET
+BT /F1 10 Tf 49 687 Td (FICTIONAL PORTFOLIO CONCEPT) Tj ET
+0.067 0.075 0.075 rg
+BT /F2 17 Tf 48 599 Td (Profile) Tj ET
+BT /F1 11 Tf 48 576 Td (Creative developer working across interface design and front-end development.) Tj ET
+BT /F1 11 Tf 48 559 Td (I build responsive, clear digital experiences with an emphasis on craft.) Tj ET
+BT /F2 17 Tf 48 502 Td (Experience) Tj ET
+BT /F1 11 Tf 48 479 Td (Creative Developer - Freelance | 2022 - Present) Tj ET
+BT /F1 11 Tf 48 462 Td (Design, development and product collaboration.) Tj ET
+BT /F1 11 Tf 48 445 Td (Front-end Developer - Pixel Studio \(Beirut\) | 2019 - 2022) Tj ET
+BT /F1 11 Tf 48 428 Td (Responsive websites and interactive digital experiences.) Tj ET
+BT /F2 17 Tf 48 360 Td (Education) Tj ET
+BT /F1 11 Tf 48 337 Td (B.Sc. in Computer Science - Lebanese University | 2015 - 2019) Tj ET
+BT /F1 11 Tf 48 320 Td (Focus on web technologies and user interfaces.) Tj ET
+BT /F2 17 Tf 48 270 Td (Skills) Tj ET
+BT /F1 11 Tf 48 247 Td (React, JavaScript, TypeScript, CSS and UI, front-end architecture,) Tj ET
+BT /F1 11 Tf 48 230 Td (and interaction design.) Tj ET
+BT /F2 17 Tf 48 177 Td (Selected concepts) Tj ET
+BT /F1 11 Tf 48 154 Td (Maison Cafe - Hospitality website) Tj ET
+BT /F1 11 Tf 48 137 Td (Orbit Finance - Fintech dashboard) Tj ET
+BT /F1 11 Tf 48 120 Td (Atlas - Mobile travel platform) Tj ET
+BT /F1 9 Tf 48 50 Td (Sample CV for a fictional Safhatech demonstration.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2121
+%%EOF

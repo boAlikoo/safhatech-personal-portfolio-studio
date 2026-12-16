@@ -1,0 +1,125 @@
+[
+  {
+    "id": "maison-cafe",
+    "title": {
+      "en": "Maison Café",
+      "ar": "ميزون كافيه"
+    },
+    "category": {
+      "en": "Hospitality website",
+      "ar": "موقع للضيافة"
+    },
+    "summary": {
+      "en": "Design and development for a neighborhood café concept.",
+      "ar": "تصميم وتطوير نموذج لمقهى محلي."
+    },
+    "description": {
+      "en": "A quiet visual identity built around a short menu, a photo-led introduction and practical visit information.",
+      "ar": "هوية بصرية هادئة تجمع قائمة مختصرة ومقدمة مصوّرة ومعلومات الزيارة."
+    },
+    "cover": {
+      "src": "/images/maison.webp",
+      "alt": {
+        "en": "Laptop displaying the Maison Café concept beside a cup of coffee",
+        "ar": "حاسوب يعرض نموذج ميزون كافيه إلى جانب فنجان قهوة"
+      },
+      "width": 1120,
+      "height": 747
+    },
+    "images": [],
+    "skills": [
+      {
+        "en": "CSS",
+        "ar": "CSS"
+      }
+    ],
+    "liveUrl": "",
+    "githubUrl": "",
+    "featured": true,
+    "visible": true,
+    "order": 1,
+    "demo": true
+  },
+  {
+    "id": "orbit-finance",
+    "title": {
+      "en": "Orbit Finance",
+      "ar": "أوربت فاينانس"
+    },
+    "category": {
+      "en": "Fintech concept",
+      "ar": "نموذج للتقنيات المالية"
+    },
+    "summary": {
+      "en": "Front-end development and interaction design.",
+      "ar": "تطوير الواجهة وتصميم التفاعل."
+    },
+    "description": {
+      "en": "A dashboard concept that makes account activity and spending trends easier to read at a glance.",
+      "ar": "نموذج لوحة تعرض نشاط الحساب واتجاهات الإنفاق بطريقة سهلة القراءة."
+    },
+    "cover": {
+      "src": "/images/orbit.webp",
+      "alt": {
+        "en": "Laptop showing the dark Orbit Finance dashboard concept",
+        "ar": "حاسوب يعرض لوحة أوربت فاينانس الداكنة"
+      },
+      "width": 1120,
+      "height": 747
+    },
+    "images": [],
+    "skills": [
+      {
+        "en": "React",
+        "ar": "React"
+      }
+    ],
+    "liveUrl": "",
+    "githubUrl": "",
+    "featured": true,
+    "visible": true,
+    "order": 2,
+    "demo": true
+  },
+  {
+    "id": "atlas",
+    "title": {
+      "en": "Atlas",
+      "ar": "أطلس"
+    },
+    "category": {
+      "en": "Travel platform",
+      "ar": "منصّة سفر"
+    },
+    "summary": {
+      "en": "Product design and development.",
+      "ar": "تصميم المنتج وتطويره."
+    },
+    "description": {
+      "en": "A mobile-first travel concept for exploring places through photography and short destination guides.",
+      "ar": "نموذج سفر مصمّم للهواتف لاستكشاف الأماكن عبر الصور وأدلة الوجهات المختصرة."
+    },
+    "cover": {
+      "src": "/images/atlas.webp",
+      "alt": {
+        "en": "Phone displaying the Atlas travel concept on a stone surface",
+        "ar": "هاتف يعرض نموذج أطلس للسفر على سطح حجري"
+      },
+      "width": 1120,
+      "height": 747
+    },
+    "images": [],
+    "skills": [
+      {
+        "en": "Interaction Design",
+        "ar": "Interaction Design"
+      }
+    ],
+    "liveUrl": "",
+    "githubUrl": "",
+    "featured": true,
+    "visible": true,
+    "order": 3,
+    "demo": true
+  }
+]

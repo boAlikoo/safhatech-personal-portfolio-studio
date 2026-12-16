@@ -1,0 +1,15 @@
+{
+  "background": "#ffffff",
+  "secondary": "#f4f6fa",
+  "primary": "#090b18",
+  "paper": "#ffffff",
+  "accent": "#123cdb",
+  "text": "#090b18",
+  "muted": "#383e50",
+  "border": "#c5cbd9",
+  "headingFont": "\"Red Hat Display\", system-ui, sans-serif",
+  "bodyFont": "Commissioner, system-ui, sans-serif",
+  "arabicFont": "Readex Pro, system-ui, sans-serif",
+  "contentWidth": "76rem",
+  "gutter": "clamp(1rem, 4vw, 4rem)"
+}

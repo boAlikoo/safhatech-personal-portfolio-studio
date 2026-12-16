@@ -1,0 +1,23 @@
+[
+  {
+    "id": "bsc",
+    "institution": {
+      "en": "Lebanese University",
+      "ar": "الجامعة اللبنانية"
+    },
+    "degree": {
+      "en": "B.Sc.",
+      "ar": "بكالوريوس"
+    },
+    "field": {
+      "en": "Computer Science",
+      "ar": "علوم الحاسوب"
+    },
+    "start": "2015",
+    "end": "2019",
+    "description": {
+      "en": "Focused on web technologies and user interfaces.",
+      "ar": "ركّزت على تقنيات الويب وواجهات المستخدم."
+    }
+  }
+]

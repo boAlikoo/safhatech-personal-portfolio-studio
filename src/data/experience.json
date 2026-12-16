@@ -1,0 +1,45 @@
+[
+  {
+    "id": "freelance",
+    "position": {
+      "en": "Creative Developer",
+      "ar": "مطوّر إبداعي"
+    },
+    "organization": {
+      "en": "Freelance",
+      "ar": "عمل حرّ"
+    },
+    "location": {
+      "en": "Beirut",
+      "ar": "بيروت"
+    },
+    "start": "2022",
+    "end": null,
+    "description": {
+      "en": "Design, development and product collaboration.",
+      "ar": "تصميم وتطوير وتعاون على المنتجات الرقمية."
+    },
+    "responsibilities": []
+  },
+  {
+    "id": "pixel",
+    "position": {
+      "en": "Front-end Developer",
+      "ar": "مطوّر واجهات أمامية"
+    },
+    "organization": {
+      "en": "Pixel Studio",
+      "ar": "استوديو بيكسل"
+    },
+    "location": {
+      "en": "Beirut",
+      "ar": "بيروت"
+    },
+    "start": "2019",
+    "end": "2022",
+    "description": {
+      "en": "Built responsive websites and interactive experiences.",
+      "ar": "طوّرت مواقع متجاوبة وتجارب تفاعلية."
+    }
+  }
+]

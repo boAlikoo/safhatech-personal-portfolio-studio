@@ -1,0 +1,82 @@
+{
+  "id": "karim-haddad",
+  "initials": "KH",
+  "name": {
+    "en": "Karim Haddad",
+    "ar": "كريم حدّاد"
+  },
+  "headline": {
+    "en": "Creative",
+    "ar": "مطوّر"
+  },
+  "headlineStrong": {
+    "en": "developer.",
+    "ar": "مبدع."
+  },
+  "headlineAccent": {
+    "en": "Practical thinker.",
+    "ar": "بتفكير عملي."
+  },
+  "intro": {
+    "en": "I’m Karim, a creative developer based in Lebanon.",
+    "ar": "أنا كريم، مطوّر إبداعي مقيم في لبنان."
+  },
+  "location": {
+    "en": "Beirut, Lebanon",
+    "ar": "بيروت، لبنان"
+  },
+  "portrait": {
+    "src": "/images/portrait.webp",
+    "alt": {
+      "en": "Portrait of Karim, the fictional portfolio professional",
+      "ar": "صورة كريم، الشخصية المهنية الخيالية"
+    },
+    "width": 1440,
+    "height": 1080
+  },
+  "aboutPhoto": null,
+  "bio": [
+    {
+      "en": "I’m a creative developer who turns thoughtful ideas into useful digital experiences. I work at the intersection of design and code, with a focus on craft, performance and clarity.",
+      "ar": "أنا مطوّر إبداعي أحوّل الأفكار المدروسة إلى تجارب رقمية عملية. أعمل عند تقاطع التصميم والبرمجة، وأهتم بالإتقان والأداء والوضوح."
+    }
+  ],
+  "interests": [],
+  "contactHeading": {
+    "en": "Let’s work",
+    "ar": "لنعمل"
+  },
+  "contactAccent": {
+    "en": "together.",
+    "ar": "معاً."
+  },
+  "contactIntro": {
+    "en": "Have a project in mind or just want to say hi?",
+    "ar": "هل لديك مشروع في ذهنك أو ترغب في إلقاء التحية؟"
+  },
+  "contact": {
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "linkedin": "",
+    "github": "",
+    "instagram": "",
+    "additional": []
+  },
+  "cv": {
+    "path": "/documents/karim-haddad-cv.pdf",
+    "filename": "Karim-Haddad-CV.pdf"
+  },
+  "metadata": {
+    "title": {
+      "en": "Karim Haddad | Creative Developer",
+      "ar": "كريم حدّاد | مطوّر إبداعي"
+    },
+    "description": {
+      "en": "Selected work and curriculum vitae for Karim Haddad, a fictional creative developer in Beirut.",
+      "ar": "أعمال مختارة وسيرة ذاتية لكريم حدّاد، مطوّر إبداعي خيالي في بيروت."
+    },
+    "image": "/images/portrait.webp",
+    "favicon": "/favicon.svg"
+  }
+}

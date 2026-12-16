@@ -1,0 +1,56 @@
+[
+  {
+    "id": "react",
+    "label": {
+      "en": "React",
+      "ar": "React"
+    },
+    "kind": "technical",
+    "order": 1
+  },
+  {
+    "id": "js",
+    "label": {
+      "en": "JavaScript",
+      "ar": "JavaScript"
+    },
+    "kind": "technical",
+    "order": 2
+  },
+  {
+    "id": "ts",
+    "label": {
+      "en": "TypeScript",
+      "ar": "TypeScript"
+    },
+    "kind": "technical",
+    "order": 3
+  },
+  {
+    "id": "css",
+    "label": {
+      "en": "CSS & UI",
+      "ar": "CSS وتصميم الواجهات"
+    },
+    "kind": "technical",
+    "order": 4
+  },
+  {
+    "id": "architecture",
+    "label": {
+      "en": "Front-end Architecture",
+      "ar": "بنية الواجهات الأمامية"
+    },
+    "kind": "technical",
+    "order": 5
+  },
+  {
+    "id": "interaction",
+    "label": {
+      "en": "Interaction Design",
+      "ar": "تصميم التفاعل"
+    },
+    "kind": "professional",
+    "order": 6
+  }
+]
